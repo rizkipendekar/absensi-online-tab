@@ -1,0 +1,151 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Absensi Online</title>
+  <link rel="stylesheet" href="style.css" />
+</head>
+
+<body>
+<!-- HEADER FIXED -->
+<header style="
+  position: fixed;
+  top: 0;
+  left: 0;
+  width: 100%;
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  background-color: #f0f0f0;
+  padding: 15px 30px;
+  border-bottom: 8px solid #706262;
+  z-index: 1000;
+  box-shadow: 0 2px 8px rgba(0,0,0,0.2);
+">
+
+  <!-- Logo kiri -->
+  <img src="TEMPAT FOTO ABSENSI/lambang kiri.png" alt="Logo Kiri"
+       style="height: 100px; width: 100px; object-fit: contain;" />
+
+  <!-- Judul tengah -->
+  <div style="text-align: center; flex-grow: 1;">
+    <h1>WELCOME TO SCHOOL</h1>
+    <h2` style="margin: 0; font-size: 28px;">SMK TI ANNAJIYAH</h2>
+    <h style="margin: 0; font-size: 20px;">Bahrul Ulum Tambakberas Jombang</h3>
+    <h4 style="margin: 0; font-size: 15px;">
+      Alamat: Jl. KH. ABD. WAHAB HASBULLAH Gg.3, Tambakberas Desa No.Dusun, Tambak Rejo,
+      Kec. Jombang, Kabupaten Jombang, Jawa Timur 61419
+    </h4>
+  </div>
+
+  <!-- Logo kanan -->
+  <img src="TEMPAT FOTO ABSENSI/lambang kanan.png" alt="Logo Kanan"
+       style="height: 100px; width: 100px; object-fit: contain;" />
+</header>
+
+<!-- Spacer supaya konten tidak tertutup header -->
+<div style="height: 150px;"></div>
+
+<!-- FORM ABSENSI -->
+<section class="form-section">
+  <h2>Form Absensi</h2>
+  <form id="absensiForm">
+    <div class="form-group">
+      <label for="idKartu">ID Kartu Siswa:</label>
+      <input type="text" id="idKartu" readonly
+             placeholder="ID Kartu akan digenerate otomatis"
+             style="background-color: #f8f9fa;">
+    </div>
+
+    <div class="form-group">
+      <label for="nama">Nama Lengkap:</label>
+      <input type="text" id="nama" required placeholder="Masukkan nama lengkap Anda">
+    </div>
+
+    <div class="form-group">
+      <label for="kelas">Kelas:</label>
+      <input type="text" id="kelas" required placeholder="Masukkan kelas Anda (XI SMK TI)">
+    </div>
+
+    <div class="form-group">
+      <label for="status">Status Kehadiran:</label>
+      <select id="status" required>
+        <option value="">-- Pilih Status --</option>
+        <option value="Hadir">Hadir</option>
+        <option value="Izin">Izin</option>
+        <option value="Sakit">Sakit</option>
+        <option value="Alpa">Alpa</option>
+      </select>
+    </div>
+
+    <button type="submit" class="btn">Simpan Absensi</button>
+  </form>
+</section>
+
+<!-- TABEL ABSENSI -->
+<section class="table-section">
+  <h2>Daftar Kehadiran Hari Ini</h2>
+  <table id="tabelAbsensi">
+    <thead>
+      <tr>
+        <th>No</th>
+        <th>ID Kartu</th>
+        <th>Nama</th>
+        <th>Kelas</th>
+        <th>Status</th>
+        <th>Waktu</th>
+        <th>Aksi</th>
+      </tr>
+    </thead>
+    <tbody></tbody>
+  </table>
+  <button id="hapusSemua" class="btn-hapus">Hapus Semua Data</button>
+</section>
+
+<!-- TENTANG KAMI -->
+<section style="background-color: #f9f9f9; padding: 30px; margin-top: 40px; border-top: 4px solid #706262;">
+  <h2 style="text-align: center; color: #333;">Tentang Kami</h2>
+  <div style="max-width: 900px; margin: 0 auto; text-align: center; line-height: 1.7; color: #444;">
+    <p><strong>SMK TI ANNAJIYAH</strong> merupakan salah satu lembaga pendidikan kejuruan unggulan di bawah naungan
+    <strong>Pondok Pesantren Bahrul Ulum Tambakberas Jombang</strong>. 
+    Sekolah ini berfokus pada pengembangan keterampilan teknologi informasi, dengan tujuan mencetak generasi muda yang
+    <em>berilmu, beriman, dan berakhlak mulia</em>.</p>
+
+    <p>Sistem Absensi Online ini dikembangkan untuk meningkatkan kedisiplinan siswa dan memudahkan pihak sekolah dalam
+    melakukan pencatatan kehadiran secara cepat, akurat, dan transparan.</p>
+
+    <p>Diharapkan dengan adanya aplikasi ini, proses absensi menjadi lebih efisien dan mendukung digitalisasi pendidikan
+    di lingkungan sekolah.</p>
+  </div>
+</section>
+
+<!-- FOOTER -->
+<footer style="background-color: #706262; color: #fff; text-align: center; padding: 20px;">
+  <p>2025 SMK TI ANNAJIYAH | Absensi Online dilindungi hak cipta</p>
+</footer>
+
+<!-- SPONSOR & KONTAK -->
+<section style="background-color: #f0f0f0; padding: 25px; border-top: 3px solid #706262; text-align: center;">
+  <h2 style="margin-bottom: 15px;">hubungi kontak kami...</h2>
+
+  <!-- Logo sponsor -->
+  <div style="display: flex; justify-content: center; align-items: center; gap: 25px; margin-bottom: 20px;">
+    <img src="TEMPAT FOTO ABSENSI/foto pribadi.jpg" alt="foto sembarang wkwkw" style="height: 60px; width: auto;">
+    <img src="TEMPAT FOTO ABSENSI/foto pribadii.jpg" alt="podo ae" style="height: 60px; width: auto;">
+  </div>
+
+  <!-- Kontak Sosial -->
+  <div style="display: flex; justify-content: center; align-items: center; gap: 30px; font-size: 18px;">
+    <a href="https://wa.me/6283899689411" target="_blank" style="text-decoration: none; color: #25D366;">
+      📱 WhatsApp: <strong>+62 838-9968-9411</strong>
+    </a>
+    <a href="https://instagram.com/nama_p3nggunaaa1" target="_blank" style="text-decoration: none; color: #E1306C;">
+      📸 Instagram: <strong>@nama_p3nggunaaa1</strong>
+    </a>
+  </div>
+</section>
+
+<script src="skript.js"></script>
+</body>
+</html>
